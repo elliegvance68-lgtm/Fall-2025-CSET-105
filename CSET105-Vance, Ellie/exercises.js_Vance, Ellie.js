@@ -1,0 +1,5 @@
+console.log("These are what I \"orderd\" -\n\t1. My son's watch \n\t2. 12 cans of soda \n\t3. Some chips -\n\t\tLays\n\t\tPringles\nYes. The order id is \\5412\\");
+console.log(`\n125 divided by PI ${125/Math.PI}\n\nThe current world population is about 7000000000 \nLets say that 7.139 % of them are financially stable \nThat makes ${7e9*7.139/100} people.\nIf 499730000 people each donate $0.01 a day, \nimagine how much money we can collect! \n499730000 * 0.01 would be ${499730000*0.01} dollars a day! \nWhich is equilvalent to ${499730000*365} dollars a year!\n`);
+console.log("true\ntrue\nfalse\ntrue\nfalse\ntrue\nfalse\nfalse\nfalse\ntrue\ntrue\n")
+console.log("Explanation:\n \nUsing these different methods showed me how to accurately make indents, how to do math in code instead of using a calculator, and it showed me how I can still come up with the same outcomes you would see in an HTML file, but using different keys in Javascript.")
+ 
